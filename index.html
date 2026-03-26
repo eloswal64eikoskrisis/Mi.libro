@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Santuario de Escritura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <nav id="sidebar" class="sidebar">
+            <h2>📚 Índice</h2>
+            <ul id="chapter-list"></ul>
+            <hr>
+            <button id="export-btn" class="secondary-btn">💾 Descargar Copia</button>
+            <button id="import-trigger" class="secondary-btn">📂 Cargar Archivo</button>
+            <input type="file" id="import-input" accept=".json" style="display: none;">
+        </nav>
+
+        <main class="reader-section">
+            <header>
+                <h1 id="story-title">Cargando...</h1>
+                <div class="controls">
+                    <button onclick="changeFontSize(-2)">A-</button>
+                    <button onclick="changeFontSize(2)">A+</button>
+                    <button id="theme-btn">🌙</button>
+                </div>
+            </header>
+            
+            <article id="content">
+                </article>
+
+            <footer class="navigation-btns">
+                <button id="prev-btn">← Anterior</button>
+                <button id="next-btn">Siguiente →</button>
+            </footer>
+
+            <hr class="separator">
+
+            <section id="editor-section">
+                <h3>🖋️ Nuevo Capítulo</h3>
+                <input type="text" id="new-title" placeholder="Título...">
+                <textarea id="new-content" placeholder="Escribe aquí..." rows="6"></textarea>
+                <button id="save-btn" class="primary-btn">Añadir a la App</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
